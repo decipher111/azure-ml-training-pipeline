@@ -1,0 +1,27 @@
+# Data files (downloaded / generated)
+data/*
+!data/.gitkeep
+*.parquet
+*.csv
+
+# MLflow local tracking store
+mlruns/
+mlartifacts/
+
+# Local Azure config containing real IDs (keep only the .example file)
+config/azure_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Azure ML / model outputs
+credit_defaults_model/
+*.pkl
+
+# Local Claude Code settings (not part of the project)
+.claude/

@@ -1,0 +1,7 @@
+{
+  "subscription_id": "<SUBSCRIPTION_ID>",
+  "resource_group": "<RESOURCE_GROUP>",
+  "workspace_name": "<AML_WORKSPACE_NAME>",
+
+  "_comment": "Copy this file to azure_config.json and fill in your real values. To find them: open https://ml.azure.com, select your workspace, and click the workspace name in the top-right toolbar. azure_config.json is gitignored so your IDs are never committed. Alternatively, set environment variables AZ_SUBSCRIPTION_ID, AZ_RESOURCE_GROUP, AZ_WORKSPACE_NAME instead of using this file."
+}

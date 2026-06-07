@@ -1,0 +1,2 @@
+# Keeps the data/ folder in version control.
+# Downloaded CSV and generated Parquet files land here and are gitignored.

@@ -1,0 +1,26 @@
+name: model-env
+# Environment REGISTERED IN AZURE ML and used by the Stage 3 command job
+# (see azureml/create_environment.py). This mirrors the conda.yaml from
+# tutorial-train-model as closely as is still installable. It is layered on
+# top of a curated Azure ML base image, so it only needs the training deps.
+#
+# This file is NOT used for local development -- use environment/conda.yaml
+# for that. This one is uploaded to the workspace as the job runtime.
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pip
+  - scikit-learn
+  - scipy
+  - pandas>=1.1
+  - pip:
+      - inference-schema[numpy-support]
+      - mlflow
+      - mlflow-skinny
+      - azureml-mlflow
+      - psutil
+      - tqdm
+      - ipykernel
+      - matplotlib
